@@ -1,13 +1,13 @@
-##  Artax Masternode Guide (Cold Node: Windows or Mac Local Wallet + Linux VPS)
+##  Artax Masternode Guide: Cold Windows or Mac Local Wallet + Linux VPS
 written by ihackcoinz and NinjaFoot
 
 ### Phase 1: Perform these steps on your local Windows or Mac Wallet
 1. Open the Debug Console: Click “`Tools -> Debug Console`” on the top wallet menu bar<BR>
 
-2. Generate Masternode Key and record it (Enter into Debug Console)
+2. Generate Masternode Key and record it (Enter into Debug Console):
     <BR>`masternode genkey`<BR>
 
-3. Generate XAX masternode address and record it (Enter into Debug Console)
+3. Generate XAX masternode address and record it (Enter into Debug Console):
  <BR>`getaccountaddress <alias-name>`
 
 4. Send exactly 2500 XAX to the address generated above
@@ -24,7 +24,7 @@ written by ihackcoinz and NinjaFoot
 
 8. Save masternode configuration file
 
-9. (optional) Encrypt Windows Wallet: Click “`Settings -> Encrypt Wallet...`”
+9. (optional) Encrypt Windows/Mac Wallet: Click “`Settings -> Encrypt Wallet...`”
 
 10. Backup Windows/Mac Wallet: Click “`File -> Backup Wallet...`”
 
