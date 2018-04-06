@@ -38,9 +38,9 @@ Prerequisites:
 ### Phase2: Run these commands on your Ubuntu Linux 16.04 VPS
 Connect your VPS with an SSH client like PuTTy (Windows) or Terminal (Mac) and run the following:
 
-`wget https://github.com/NinjaFoot/Artax-XAX-/releases/download/1.1/install_artax_mn_1.1.sh`<br>
-`sudo chmod +x install_artax_mn_1.1.sh`<br>
-`./install_artax_mn_1.1.sh`<br>
+1. `wget https://github.com/NinjaFoot/Artax-XAX-/releases/download/1.1/install_artax_mn_1.1.sh`<br>
+2. `sudo chmod +x install_artax_mn_1.1.sh`<br>
+3. `./install_artax_mn_1.1.sh`<br>
 
 ### Phase 3: Perform these steps on your local Windows or Mac Wallet
 1. Open Windows/Mac Wallet
