@@ -1,61 +1,80 @@
 ##  Artax Masternode Guide (Cold Node: Windows or Mac Local Wallet + Linux VPS)
-written by @ihackcoinz and @NinjaFoot
+written by ihackcoinz and NinjaFoot
 
-### Phase 1: Perform these steps on your local Windows Wallet
-1. Open the Debug Console: Click “Tools -> Debug Console” on the top wallet menu bar
+### Phase 1: Perform these steps on your local Windows or Mac Wallet
+1. Open the Debug Console: Click “`Tools -> Debug Console`” on the top wallet menu bar<BR>
+
 2. Generate Masternode Key and record it (Enter into Debug Console)
-    <BR>`masternode genkey`
+    <BR>`masternode genkey`<BR>
+
 3. Generate XAX masternode address and record it (Enter into Debug Console)
  <BR>`getaccountaddress <alias-name>`
+
 4. Send exactly 2500 XAX to the address generated above
-5. Generate txid and output index for receipt of 2500 XAX (Enter into Debug Console)
-    <BR>`masternode outputs`
-6. Open the masternode configuration file 
- <BR>Windows: `C:\Users\<username>\AppData\Roaming\ArtaxCore\masternode.conf`
- <BR>Mac: `~/Library/Application Support/ArtaxCore/masternode.conf`
+
+5. Generate txid and output index for receipt of 2500 XAX (Enter into Debug Console):
+    <BR>`masternode outputs`<BR><BR>(This will return a message that contains a long code followed by a single digit. The long code is your transaction id (txid) and the single digit is the output index.)
+
+6. Open the masternode configuration file from this location: 
+ <BR>Windows Wallet:<BR> `C:\Users\<username>\AppData\Roaming\ArtaxCore\masternode.conf`
+ <BR>Mac Wallet:<BR>`~/Library/Application Support/ArtaxCore/masternode.conf`
+
 7. Enter the following into a single line within the masternode configuration file:<BR>
 `<alias-name> <VPS IP address>:21527 <masternode key> <txid for 2500 XAX> <output index for 2500 XAX>`
+
 8. Save masternode configuration file
-9. (optional) Encrypt Windows Wallet: Click “Settings -> Encrypt Wallet...”
-10. Backup Windows Wallet: Click “File -> Backup Wallet...”
-11. Close Windows Wallet
-Phase 2: Perform these steps on your Ubuntu 16.04 VPS
+
+9. (optional) Encrypt Windows Wallet: Click “`Settings -> Encrypt Wallet...`”
+
+10. Backup Windows/Mac Wallet: Click “`File -> Backup Wallet...`”
+
+11. Close Windows/Mac Wallet<BR>
+
+### Phase 2: Perform these steps on your Ubuntu 16.04 VPS
 1. Acquire an Ubuntu 16.04 VPS with at least 1GB of RAM from vultr.com (or other provider)
-2. Enable swap memory on VPS:
-free
-dd if=/dev/zero of=/var/swap.img bs=1024k count=1000 mkswap /var/swap.img
-swapon /var/swap.img
-free
-3. Install Dependencies - Run these commands in order, one at a time:
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get dist-upgrade
-sudo apt-get install git
-sudo apt-get install software-properties-common
-sudo apt-get install build-essential libtool autotools-dev pkg-config libssl-dev sudo apt-get install libboost-all-dev
-sudo apt-get install libevent-dev
-sudo apt-get install libminiupnpc-dev
-sudo apt-get install autoconf
-sudo apt-get install automake
-sudo add-apt-repository ppa:bitcoin/bitcoin
-sudo apt-get update
-sudo apt-get install libdb4.8-dev libdb4.8++-dev
+
+2. Enable swap memory on VPS:<BR>
+`free`<BR>
+`dd if=/dev/zero of=/var/swap.img bs=1024k count=1000`<BR>
+`mkswap /var/swap.img`<BR>
+`swapon /var/swap.img`<BR>
+`free`<BR>
+
+3. Install Dependencies - Run these commands in order, one at a time:<BR>
+`sudo apt-get update`<BR>
+`sudo apt-get upgrade`<BR>
+`sudo apt-get dist-upgrade`<BR>
+`sudo apt-get install git`<BR>
+`sudo apt-get install software-properties-common`<BR>
+`sudo apt-get install build-essential libtool autotools-dev pkg-config libssl-dev`<BR>
+`sudo apt-get install libboost-all-dev`<BR>
+`sudo apt-get install libevent-dev`<BR>
+`sudo apt-get install libminiupnpc-dev`<BR>
+`sudo apt-get install autoconf`<BR>
+`sudo apt-get install automake`<BR>
+`sudo add-apt-repository ppa:bitcoin/bitcoin`<BR>
+`sudo apt-get update`<BR>
+`sudo apt-get install libdb4.8-dev libdb4.8++-dev`<BR>
    
-4. Build Artax from Source
-cd ~
-git clone https://github.com/Artax-Project/Artax cd Artax
-sudo chmod +x autogen.sh
-sudo ./autogen.sh
-sudo ./configure
-sudo chmod +x share/genbuild.sh
-sudo make
-5. Run Daemon to populate wallet configuration folder (~/.artaxcore)
-    cd ~/Artax/src
-    ./artaxd –daemon
-6. Kill Daemon
-    killall artaxd
-7. Open configuration file
-    vi ~/.artaxcore/artax.conf
+4. Build Artax from Source<BR>
+`cd ~`<BR>
+`git clone https://github.com/Artax-Project/Artax cd Artax`<BR>
+`sudo chmod +x autogen.sh`<BR>
+`sudo ./autogen.sh`<BR>
+`sudo ./configure`<BR>
+`sudo chmod +x share/genbuild.sh`<BR>
+`sudo make`<BR>
+
+5. Run Daemon to populate wallet configuration folder (~/.artaxcore)<BR>
+`cd ~/Artax/src`<BR>
+`./artaxd –daemon`<BR>
+
+6. Kill Daemon<BR>
+`killall artaxd`
+
+7. Open configuration file<BR>
+`vi ~/.artaxcore/artax.conf`<BR>
+
 8. Enter the following information into the configuration file (press ‘i’ to insert text, and ‘:wq’ to save)
 rpcuser=<long random string> rpcpassword=<longer random string> rpcallowip=127.0.0.1
 bind=<VPS IP address>:21527 masternode=1 masternodeprivkey=<masternode key> addnode=159.203.161.244 addnode=104.131.44.238 addnode=178.62.57.88 addnode=159.65.94.40
