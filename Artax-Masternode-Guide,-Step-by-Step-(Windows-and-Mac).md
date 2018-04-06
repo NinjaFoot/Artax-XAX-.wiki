@@ -19,7 +19,7 @@ written by ihackcoinz and NinjaFoot
  <BR>Windows Wallet:<BR> `C:\Users\<username>\AppData\Roaming\ArtaxCore\masternode.conf`
  <BR>Mac Wallet:<BR>`~/Library/Application Support/ArtaxCore/masternode.conf`
 
-7. Enter the following into a single line within the masternode configuration file:<BR>
+7. Enter the following into a **single line** within the masternode configuration file:<BR>
 `<alias-name> <VPS IP address>:21527 <masternode key> <txid for 2500 XAX> <output index for 2500 XAX>`
 
 8. Save masternode configuration file
@@ -31,7 +31,7 @@ written by ihackcoinz and NinjaFoot
 11. Close Windows/Mac Wallet<BR>
 
 ### Phase 2: Perform these steps on your Ubuntu 16.04 VPS
-1. Acquire an Ubuntu 16.04 VPS with at least 1GB of RAM from vultr.com (or other provider)
+1. Acquire an Ubuntu 16.04 VPS with at least 1GB of RAM from vultr.com (or other provider) and connect to it with an SSH client like PuTTy (Windows) or Terminal (Mac).
 
 2. Enable swap memory on VPS:<BR>
 `free`<BR>
