@@ -75,14 +75,26 @@ written by ihackcoinz and NinjaFoot
 7. Open configuration file<BR>
 `vi ~/.artaxcore/artax.conf`<BR>
 
-8. Enter the following information into the configuration file (press ‘i’ to insert text, and ‘:wq’ to save)
-rpcuser=<long random string> rpcpassword=<longer random string> rpcallowip=127.0.0.1
-bind=<VPS IP address>:21527 masternode=1 masternodeprivkey=<masternode key> addnode=159.203.161.244 addnode=104.131.44.238 addnode=178.62.57.88 addnode=159.65.94.40
-9. Run Daemon to synchronize wallet
-    ./artaxd –daemon
-10. Monitor synchronization status until ‘"blocks": <current block num>’ is synchronized with explorer ./artax-cli getinfo
-Phase 3: Perform these steps on your local Windows Wallet
-1. Open Windows Wallet
+8. Enter the following information into the configuration file (press ‘i’ to insert text, and ‘:wq’ to save)<BR>
+`rpcuser=<long random string>`<BR>
+`rpcpassword=<longer random string>`<BR>
+`rpcallowip=127.0.0.1`<BR>
+`bind=<VPS IP address>:21527`<BR>
+`masternode=1`<BR>
+`masternodeprivkey=<masternode key>`<BR>
+`addnode=159.203.161.244`<BR>
+`addnode=104.131.44.238`<BR>
+`addnode=178.62.57.88`<BR>
+`addnode=159.65.94.40`<BR>
+
+9. Run Daemon to synchronize wallet<BR>
+`./artaxd –daemon`
+
+10. Monitor synchronization status until ‘"blocks": <current block num>’ is synchronized with explorer <BR>
+`./artax-cli getinfo`
+
+### Phase 3: Perform these steps on your local Windows or Mac Wallet
+1. Open Windows/Mac Wallet
 2. Click the “Masternodes” tab
 3. Click the “My Masternodes” sub-tab
 4. Select the masternode you would like to start (click)
