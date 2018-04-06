@@ -14,7 +14,7 @@ Run these commands on your Ubuntu Linux 16.04 VPS:
 
 Credit and notes: Thanks to @HawkEye for creating the original script, @Boostx for editing it. 
 
-The version of the script used in this guide is a customized edit in which differs from the original in the following ways:
+The version of the script used in this guide is a customized edit which differs from the original in the following ways:
 
 1. A 2GB swap file will be created instead of 4GB
 2. 'externalip=' will be used instead of 'bind=' when populating artax.conf
