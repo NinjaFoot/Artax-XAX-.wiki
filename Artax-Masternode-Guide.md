@@ -95,8 +95,8 @@ written by ihackcoinz and NinjaFoot
 
 ### Phase 3: Perform these steps on your local Windows or Mac Wallet
 1. Open Windows/Mac Wallet
-2. Click the “Masternodes” tab
-3. Click the “My Masternodes” sub-tab
+2. Click the “`Masternodes`” tab
+3. Click the “`My Masternodes`” sub-tab
 4. Select the masternode you would like to start (click)
-5. Click the “Start alias” button
+5. Click the “`Start alias`” button
 6. You should receive a message stating that your masternode has started successfully
