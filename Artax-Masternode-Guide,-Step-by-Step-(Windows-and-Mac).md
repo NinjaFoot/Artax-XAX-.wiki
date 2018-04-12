@@ -57,7 +57,8 @@
    
 4. Build Artax from Source<BR>
 `cd ~`<BR>
-`git clone https://github.com/Artax-Project/Artax cd Artax`<BR>
+`git clone https://github.com/Artax-Project/Artax`<BR>
+`cd Artax`<BR>
 `sudo chmod +x autogen.sh`<BR>
 `sudo ./autogen.sh`<BR>
 `sudo ./configure`<BR>
