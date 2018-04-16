@@ -82,8 +82,6 @@
 `bind=<VPS IP address>:21527`<BR>
 `masternode=1`<BR>
 `masternodeprivkey=<masternode key>`<BR>
-`addnode=159.203.161.244`<BR>
-
 `addnode=45.32.233.39:21527`<BR>
 `addnode=144.202.74.29:21527`<BR>
 `addnode=199.247.0.99:21527`<BR>
