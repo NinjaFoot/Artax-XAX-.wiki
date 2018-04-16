@@ -87,6 +87,8 @@
 `addnode=178.62.57.88`<BR>
 `addnode=159.65.94.40`<BR>
 
+**Note:** Regarding addnode entries: if your daemon is not making any connections after a few minutes from starting it, you maye need to update the node list, rather than use the above. The two best ways to get a current node list are copying the most recent list in the #nodes chat on our Discord server, or by visiting [artax.mn.zone](http://artax.mn.zone) and clicking the icon next to 'ADDNODES:'. This will copy a small list of active nodes to your computer's clipboard. You can then paste that list directly in your .conf file.<BR>
+
 9. Run Daemon to synchronize wallet<BR>
 `./artaxd –daemon`
 
