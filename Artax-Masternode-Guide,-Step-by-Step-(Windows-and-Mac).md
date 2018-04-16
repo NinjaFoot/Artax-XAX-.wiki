@@ -14,8 +14,7 @@
 5. Generate txid and output index for receipt of 2500 XAX (Enter into Debug Console):
     <BR>`masternode outputs`<BR><BR>(This will return a message that contains a long code followed by a single digit. The long code is your transaction id (txid) and the single digit is the output index.)
 
-6. Open the masternode configuration directly from the wallet by going to `Tools -> Open Masternode Configuration File`<BR>
-Alternatively, you can open the file from this location: 
+6. Open the masternode configuration file directly from the wallet by going to `Tools -> Open Masternode Configuration File`. <BR><BR>Alternatively, you can open the file from this location:
  <BR>Windows Wallet:<BR> `C:\Users\<username>\AppData\Roaming\ArtaxCore\masternode.conf`
  <BR>Mac Wallet:<BR>`~/Library/Application Support/ArtaxCore/masternode.conf`
 
