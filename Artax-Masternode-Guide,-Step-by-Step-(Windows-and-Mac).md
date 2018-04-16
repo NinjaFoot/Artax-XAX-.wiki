@@ -83,9 +83,27 @@
 `masternode=1`<BR>
 `masternodeprivkey=<masternode key>`<BR>
 `addnode=159.203.161.244`<BR>
-`addnode=104.131.44.238`<BR>
-`addnode=178.62.57.88`<BR>
-`addnode=159.65.94.40`<BR>
+
+`addnode=45.32.233.39:21527`<BR>
+`addnode=144.202.74.29:21527`<BR>
+`addnode=199.247.0.99:21527`<BR>
+`addnode=35.185.28.120:21527`<BR>
+`addnode=45.32.22.238:21527`<BR>
+`addnode=140.82.60.29:21527`<BR>
+`addnode=108.61.252.205:21527`<BR>
+`addnode=45.63.82.193:21527`<BR>
+`addnode=46.101.48.90:21527`<BR>
+`addnode=132.148.139.228:21527`<BR>
+`addnode=121.63.252.178:21512`<BR>
+`addnode=199.247.6.97:21527`<BR>
+`addnode=173.208.188.35:21527`<BR>
+`addnode=52.47.168.149:21527`<BR>
+`addnode=144.202.36.100:21544`<BR>
+`addnode=207.148.0.96:21527`<BR>
+`addnode=54.37.72.144:21532`<BR>
+`addnode=104.207.143.189:21527`<BR>
+`addnode=165.227.87.76:21529`<BR>
+`addnode=207.154.194.110:21527`<BR>
 
 **Note:** Regarding addnode entries: if your daemon is not making any connections after a few minutes from starting it with the above addnode list, you may need to update list of nodes rather than use the above. The two best ways to get a current node list are copying the most recent list in the #nodes chat on our Discord server, or by visiting [artax.mn.zone](http://artax.mn.zone) and clicking the icon next to 'ADDNODES:'. This will copy a small list of active nodes to your computer's clipboard. You can then paste that list directly in your .conf file.<BR>
 
