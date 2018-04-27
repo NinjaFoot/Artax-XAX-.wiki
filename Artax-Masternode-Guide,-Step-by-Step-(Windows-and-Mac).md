@@ -124,7 +124,7 @@
 >"Error: Unable to bind to IP:21527 on this computer (bind returned error Cannot assign requested address (99))
 >Error: Failed to listen on any port. Use -listen=0 if you want this."
 
-Try replacing the 'bind=<VPS IP address>:21527' line in your VPS artax.conf file with the following:<BR>
+Try replacing the 'bind=' line in your VPS artax.conf file with the following:<BR>
 <BR>`externalip=<VPS IP address>`<BR>
 <BR>Save the file and restart the daemon.<BR>
 <BR>
