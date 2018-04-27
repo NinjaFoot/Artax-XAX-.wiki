@@ -103,8 +103,6 @@
 `addnode=165.227.87.76:21529`<BR>
 `addnode=207.154.194.110:21527`<BR>
 
-**Note:** Regarding addnode entries: if your daemon is not making any connections after a few minutes from starting it with the above addnode list, you may need to update your list of nodes rather than the ones included above. The two best ways to get a current node list are copying the most recent list in the #nodes chat on our Discord server, or by visiting [artax.mn.zone](http://artax.mn.zone) and clicking the icon next to 'ADDNODES:'. This will copy a small list of active nodes to your computer's clipboard. You can then paste that list directly in your .conf file.<BR>
-
 9. Run Daemon to synchronize wallet<BR>
 `./artaxd –daemon`
 
@@ -119,4 +117,21 @@
 5. Click the “`Start alias`” button
 6. You should receive a message stating that your masternode has started successfully
 
+### Notes
+
+**Bind Errors:** if you run artaxd and you get this error: 
+
+>"Error: Unable to bind to IP:21527 on this computer (bind returned error Cannot assign requested address (99))
+>Error: Failed to listen on any port. Use -listen=0 if you want this."
+
+Try replacing the line in your VPS artax.conf file with the following line:<BR>
+<BR>`externalip=<VPS IP address>`<BR>
+<BR>Save the file and restart the daemon.<BR>
+<BR>
+**Connection issues:** if your daemon is not making any connections after a few minutes from starting it with the included addnode list above, you may need to update your list of nodes rather than using the ones above.<BR><BR>
+The two best ways to get a current node list are:<BR>
+
+A) Copying the most recent list in the #nodes chat on our Discord server, OR...<BR>
+B) Visiting [artax.mn.zone](http://artax.mn.zone) and clicking the icon next to 'ADDNODES:'. This will copy a small list of active nodes to your computer's clipboard. You can then paste that list directly in your .conf file.<BR>
+<BR>
 Credit: written by ihackcoinz and NinjaFoot
