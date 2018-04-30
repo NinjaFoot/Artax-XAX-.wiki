@@ -1,5 +1,8 @@
 ##  Artax Hot Wallet Masternode Guide (Windows & Mac)
 
+### Disclaimer:<BR>
+The type of Masternode setup in this guide is not recommended. We strongly urge you to run a cold masternode setup utilizing a linux VPS. In a hot setup, all of your coins are co-located on your masternode, which the IP address is made public. This poses a security threat to your coins, whereas a cold setup is less risky because the coins are not located on the same device as the masternode. Whatever setup you chose, always encrypt and backup your wallet (wallet.dat) file. For information on how to run a cold masternode setup, please see this guide: [Artax Masternode Guide, Step by Step (Windows and Mac)](https://github.com/NinjaFoot/Artax-XAX-/wiki/Artax-Masternode-Guide,-Step-by-Step-(Windows-and-Mac))
+
 ### Phase 1: Perform these steps on your local Windows or Mac Wallet
 1. Open the Debug Console: Click “`Tools -> Debug Console`” on the top wallet menu bar<BR>
 
