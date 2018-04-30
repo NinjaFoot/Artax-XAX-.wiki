@@ -23,7 +23,7 @@ The type of Masternode setup in this guide is **not** recommended. We strongly u
  <BR>Mac Wallet:<BR>`~/Library/Application Support/ArtaxCore/masternode.conf`
 
 7. Enter the following into a **single line** within the masternode configuration file:<BR>
-`<alias-name> <VPS IP address>:21527 <masternode key> <txid for 2500 XAX> <output index for 2500 XAX>`
+`<alias-name> <Your IP address>:21527 <masternode key> <txid for 2500 XAX> <output index for 2500 XAX>`
 
 8. Save masternode configuration file
 
