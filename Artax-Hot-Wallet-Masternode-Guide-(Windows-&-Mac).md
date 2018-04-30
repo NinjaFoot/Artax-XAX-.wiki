@@ -81,7 +81,7 @@ The type of Masternode setup in this guide is **not** recommended. We strongly u
 
 ## Notes
 <BR>
-**Connection issues:** if your daemon is not making any connections after a few minutes from starting it with the included addnode list above, you may need to update your list of nodes rather than using the ones above.<BR><BR>
+**Connection issues:** if your wallet is not making any connections after a few minutes from starting it with the addnode list above, you may need to update your list of nodes rather than using these.<BR><BR>
 The two best ways to get a current node list are:<BR>
 
 A) Copying the most recent list in the #nodes chat on our Discord server, OR...<BR>
