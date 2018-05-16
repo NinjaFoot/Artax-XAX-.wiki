@@ -4,7 +4,7 @@ If the Artax Mac wallet presents an error upon first starting it, you may be mis
 
 ### Install Homebrew (brew) on your Mac and use it to install the missing libraries.
 1. Open a Terminal window, paste the following **as one line**, and hit the return key on your keyboard:<BR><BR>
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)`
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 2. Once the download and install process is completed, you will use brew to install the missing libraries. Paste the following into the Terminal window and hit the return key on your keyboard:<BR><BR>
 `brew install boost`
