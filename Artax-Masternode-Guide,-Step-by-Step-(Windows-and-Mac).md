@@ -73,9 +73,9 @@
 `killall artaxd`
 
 7. Open configuration file<BR>
-`vi ~/.artaxcore/artax.conf`<BR>
+`nano ~/.artaxcore/artax.conf`<BR>
 
-8. Enter the following information into the configuration file (press ‘i’ to insert text, and ‘:wq’ to save)<BR>
+8. Paste the following information into the configuration file (ctrl+x to exit and save). You will enter your own information for `rpcuser`, `rpcpassword`, `bind`, and `masternodeprivkey`:<BR>
 `rpcuser=<long random string>`<BR>
 `rpcpassword=<longer random string>`<BR>
 `rpcallowip=127.0.0.1`<BR>
