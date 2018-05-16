@@ -75,7 +75,7 @@
 7. Open configuration file<BR>
 `nano ~/.artaxcore/artax.conf`<BR>
 
-8. Paste the following information into the configuration file (ctrl+x to exit and save). You will enter your own information for `rpcuser`, `rpcpassword`, `bind`, and `masternodeprivkey`:<BR>
+8. Paste the following information into the configuration file (ctrl+x to exit and save). You will enter your own information after **rpcuser**, **rpcpassword**, **bind**, and **masternodeprivkey**:<BR>
 `rpcuser=<long random string>`<BR>
 `rpcpassword=<longer random string>`<BR>
 `rpcallowip=127.0.0.1`<BR>
