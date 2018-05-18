@@ -67,7 +67,7 @@
 
 5. Run Daemon to populate wallet configuration folder (~/.artaxcore)<BR>
 `cd ~/Artax/src`<BR>
-`./artaxd –daemon`<BR>
+`./artaxd -daemon`<BR>
 
 6. Kill Daemon<BR>
 `killall artaxd`
@@ -104,7 +104,7 @@
 `addnode=207.154.194.110:21527`<BR>
 
 9. Run Daemon to synchronize wallet<BR>
-`./artaxd –daemon`
+`./artaxd -daemon`
 
 10. Monitor synchronization status until ‘"blocks": <current block num>’ is synchronized with explorer <BR>
 `./artax-cli getinfo`
