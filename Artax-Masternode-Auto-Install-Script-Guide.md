@@ -1,5 +1,4 @@
-![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png)
-## Artax Masternode Auto-Install Script Guide 
+![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png) 
 
 This guide will assist you in setting up an Artax Masternode using an auto-install script
 
