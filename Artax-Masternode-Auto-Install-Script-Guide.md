@@ -1,6 +1,6 @@
 ![](https://github.com/NinjaFoot/Artax-XAX-/blob/master/ArtaxLogoBlacktext.png) 
 
-This guide will assist you in setting up an Artax Masternode using an auto-install script
+This guide will assist you in setting up an Artax Masternode using an auto-install script.
 
 Prerequisites:
 1. VPS Running Ubuntu 16.04 with at least 512MB RAM
